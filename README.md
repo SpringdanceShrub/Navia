@@ -74,6 +74,8 @@ Cada combinación también tiene una probabilidad de tráfico moderado y otra de
 Puede obtener más información técnica sobre el proyecto consultando nuestro PDF informativo haciendo clic <a href="docs/Info.pdf">aquí</a>
 <br>
 Puede ver los avances del proyecto consultando nuestro PDF informativo haciendo clic <a href="docs/Info1.5.pdf">aquí</a>
+<br>
+Dos puntos, un botón y, por alguna razón, un <a href="docs/Manual.pdf">manual de usuario</a>.
 
 ##  Instalación
 
